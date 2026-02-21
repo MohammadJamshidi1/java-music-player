@@ -1,0 +1,80 @@
+/* Root styling */
+#root {
+    -fx-background-color: #191a10; /* Dark background for the entire AnchorPane */
+}
+
+/* GridPane styling */
+#grid {
+    -fx-background-color: transparent; /* No background color to match the overall theme */
+    -fx-hgap: 20; /* Horizontal gap between elements */
+    -fx-vgap: 20; /* Vertical gap between elements */
+}
+
+/* Text Field styling */
+.text-field {
+    -fx-background-color: #ffffff; /* White background for text fields */
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-width: 0; /* Border width */
+    -fx-background-radius: 20; /* Rounded corners */
+}
+
+/* Label styling */
+.label {
+    -fx-text-fill: white; /* White text for labels */
+}
+
+/* Button styling */
+#submit_btn {
+    -fx-background-color: #439f3d; /* Green background for buttons */
+    -fx-text-fill: white; /* White text for buttons */
+    -fx-border-width: 0; /* No border */
+    -fx-padding: 5px 10px; /* Padding */
+    -fx-background-radius: 20; /* Rounded corners */
+}
+
+#submit_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8; /* Slightly transparent on hover */
+}
+
+/* DatePicker styling */
+.date-picker {
+    -fx-background-color: #ffffff; /* White background for DatePicker */
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-width: 0; /* Border width */
+    -fx-background-radius: 5; /* Rounded corners */
+}
+
+/* ChoiceBox styling */
+#choseBox {
+    -fx-cursor: hand;
+    /*-fx-background-color: #1e512b; !* White background for ChoiceBox *!*/
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-width: 0; /* Border width */
+    -fx-background-radius: 20; /* Rounded corners */
+}
+
+.choice-box .label {
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+
+.choice-box {
+    -fx-backgroundcolor: white;
+    -fx-focus-color: red;
+    -fx-faint-focus-color: white;
+    -fx-control-inner-background: white;
+    -fx-selection-bar: yellow;
+    -fx-selection-bar-text-fill: "white";
+}
+
+
+
+
+/* TextArea styling */
+#bio {
+    -fx-background-color: #ffffff; /* White background for TextArea */
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-width: 0; /* Border width */
+    -fx-background-radius: 20; /* Rounded corners */
+}

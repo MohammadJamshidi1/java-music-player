@@ -1,0 +1,14 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray or black background */
+}
+
+/* HBox styling for subscriptionVbox */
+#subscriptionVbox {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.label {
+    -fx-font-weight: bold;
+}

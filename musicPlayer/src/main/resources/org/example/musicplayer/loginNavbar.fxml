@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane fx:id="root" minHeight="-Infinity" minWidth="-Infinity" prefHeight="150.0" prefWidth="900.0" stylesheets="@../../../css/navbar.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="View.Controllers.NavbarController">
+   <children>
+      <HBox fx:id="hbox" alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="900.0" spacing="30.0">
+         <children>
+            <HBox fx:id="sidebar_hbox" alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="sidebar_btn" mnemonicParsing="false" onAction="#home" prefHeight="40.0" prefWidth="90.0" text="Back" />
+               </children>
+            </HBox>
+            <HBox fx:id="search_hbox" alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="400.0" spacing="10.0">
+               <children>
+                  <Button fx:id="search_btn" mnemonicParsing="false" onAction="#search" prefHeight="40.0" prefWidth="60.0" text="🔍" />
+                  <TextField fx:id="search_field" prefHeight="40.0" prefWidth="300.0" />
+               </children>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <padding>
+                  <Insets left="10.0" />
+               </padding>
+            </HBox>
+            <AnchorPane fx:id="anchorPane" prefHeight="200.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="logout_btn" layoutX="60.0" layoutY="28.0" mnemonicParsing="false" onAction="#logoutPage" prefHeight="40.0" prefWidth="100.0" style="-fx-background-radius: 20;" stylesheets="@../../../css/navbar.css" text="Logout" />
+               </children>
+            </AnchorPane>
+         </children>
+         <padding>
+            <Insets right="30.0" />
+         </padding>
+      </HBox>
+      <HBox fx:id="slideBar" alignment="CENTER" layoutY="85.0" prefHeight="50.0" prefWidth="900.0" spacing="150.0">
+         <padding>
+            <Insets left="30.0" />
+         </padding>
+         <children>
+            <Button fx:id="library" mnemonicParsing="false" onAction="#library" prefHeight="30.0" prefWidth="120.0" text="Library" />
+            <Button fx:id="allArtists" mnemonicParsing="false" onAction="#allArtists" prefHeight="30.0" prefWidth="120.0" text="All Artists" />
+            <Button fx:id="allAudios" mnemonicParsing="false" onAction="#allAudios" prefHeight="30.0" prefWidth="120.0" text="All Audios" />
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,63 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray background */
+}
+
+/* VBox styling for alignment */
+.vbox {
+    -fx-alignment: center;
+}
+
+/* HBox styling */
+#hbox {
+    -fx-background-color: transparent;
+    -fx-alignment: top_center;
+    -fx-padding: 20;
+}
+
+/* ImageView styling for buttons */
+#previous, #play_btn, #pause_btn, #next_btn {
+    -fx-fit-height: 100;
+    -fx-fit-width: 35;
+    -fx-pick-on-bounds: true;
+    -fx-preserve-ratio: true;
+    -fx-cursor: hand; /* Changes cursor to hand when hovered */
+}
+
+/* Play and pause button styling inside AnchorPane */
+#play_pause_pane {
+    -fx-background-color: transparent;
+    -fx-padding: 10;
+}
+
+/* Play button specific styling */
+#play_btn {
+    -fx-fit-width: 45;
+}
+
+/* Pause button specific styling */
+#pause_btn {
+    -fx-fit-width: 45;
+    -fx-opacity: 0.0; /* Initially invisible */
+}
+
+/* ProgressBar and Slider styling */
+#progressBar, #slider {
+    -fx-pref-width: 400;
+    -fx-pref-height: 10;
+}
+
+/* ProgressBar specific styling */
+#progressBar {
+    -fx-accent: #27ae60; /* Green progress bar */
+}
+
+/* Slider specific styling */
+#slider {
+    -fx-control-inner-background: #ecf0f1; /* Light gray background */
+    -fx-visible: false; /* Initially invisible */
+}
+
+#play_btn , #next_btn , #pause_btn , #previous , #slider  , #like_red , #like_white , #addToPlaylist{
+    -fx-cursor: hand;
+}

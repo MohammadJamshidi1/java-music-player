@@ -1,0 +1,30 @@
+/* Root AnchorPane styles */
+#root {
+    -fx-background-color: #191a10; /* Dark gray background */
+}
+
+/* Label styles to match the general theme */
+#title {
+    -fx-text-fill: white; /* White text for better contrast on dark background */
+    -fx-font-size: 18px;
+}
+
+/* GridPane styles to match the button styling */
+#grid {
+    -fx-background-color: transparent; /* Transparent background */
+    -fx-hgap: 50px; /* Horizontal gap between columns */
+    -fx-vgap: 50px; /* Vertical gap between rows */
+    -fx-border-width: 0; /* No border */
+}
+
+/* Button styles to match the .button class */
+#submit_btn {
+    -fx-background-color: #439f3d; /* Green background */
+    -fx-text-fill: white; /* White text */
+    -fx-padding: 5px 10px; /* Padding to match the .button class */
+}
+
+#submit_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8; /* Opacity change on hover to match the .button class */
+}

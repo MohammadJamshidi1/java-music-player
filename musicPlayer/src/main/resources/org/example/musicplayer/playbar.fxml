@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="root" prefHeight="100.0" prefWidth="900.0" stylesheets="@../../../css/playBar.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="View.Controllers.PlayBarController">
+   <children>
+      <VBox alignment="CENTER">
+         <children>
+            <HBox fx:id="hbox" alignment="TOP_CENTER" prefHeight="81.0" prefWidth="900.0">
+               <children>
+                  <ImageView fx:id="previous" fitHeight="100.0" fitWidth="35.0" onMouseClicked="#previous" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../images/previous-white.png" />
+                     </image>
+                  </ImageView>
+                  <AnchorPane fx:id="play_pause_pane" prefHeight="97.0" prefWidth="100.0">
+                     <children>
+                        <ImageView fx:id="play_btn" fitHeight="100.0" fitWidth="45.0" onMouseClicked="#play" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="15.0" AnchorPane.topAnchor="-11.0">
+                           <image>
+                              <Image url="@../../../images/play-button-white.png" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="pause_btn" disable="true" fitHeight="100.0" fitWidth="45.0" onMouseClicked="#pause" opacity="0.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="15.0" AnchorPane.topAnchor="-11.0">
+                           <image>
+                              <Image url="@../../../images/video-pause-button-white.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                     <HBox.margin>
+                        <Insets top="-3.0" />
+                     </HBox.margin>
+                  </AnchorPane>
+                  <ImageView fx:id="next_btn" fitHeight="100.0" fitWidth="35.0" onMouseClicked="#next" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../images/next-button-white.png" />
+                     </image>
+                  </ImageView>
+               </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <padding>
+                  <Insets top="20.0" />
+               </padding>
+            </HBox>
+            <AnchorPane>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+               <children>
+                  <ProgressBar fx:id="progressBar" layoutX="250.0" onMouseEntered="#MouseEnter" prefHeight="10.0" prefWidth="400.0" progress="0.0" />
+                  <Slider fx:id="slider" layoutX="250.0" layoutY="-2.0" onMouseClicked="#mouseClick" onMouseExited="#mouseExit" onMouseReleased="#mouseRelease" prefHeight="80.0" prefWidth="404.0" visible="false">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets></Slider>
+               </children>
+            </AnchorPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

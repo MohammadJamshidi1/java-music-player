@@ -1,0 +1,44 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray or black background */
+}
+
+/* HBox styling */
+#hbox, #sidebar_hbox, #search_hbox, #slideBar {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #439f3d;
+    -fx-text-fill: white;
+    -fx-border-width: 0;
+    -fx-padding: 5px 10px;
+}
+
+.button:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8;
+}
+
+/* Text Field styling */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-background-radius: 5;
+}
+
+/* Specific button styling */
+#sidebar_btn, #search_btn, #login_btn, #signup_btn, #library, #allArtists, #allAudios {
+    -fx-background-radius: 20;
+}
+
+/* Search field specific styling */
+/* Search field specific styling */
+#search_field {
+    -fx-background-radius: 20; /* Adjust the radius as needed */
+    -fx-border-width: 0;
+}
+

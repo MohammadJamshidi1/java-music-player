@@ -1,0 +1,38 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray background */
+}
+
+/* VBox styling to match the HBox styling in your CSS */
+#vbox {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Label styling to match the general text styling */
+#createPlaylist {
+    -fx-text-fill: white; /* Assuming you want white text to stand out on the dark background */
+    -fx-font-size: 48px; /* As per your original font size */
+}
+
+/* TextField styling */
+#playlistName_txt {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-background-radius: 5;
+}
+
+/* Button styling */
+#create_btn {
+    -fx-background-color: #439f3d; /* Spotify green */
+    -fx-text-fill: white;
+    -fx-border-width: 0;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 5;
+}
+
+#create_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8;
+}

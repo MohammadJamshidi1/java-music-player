@@ -1,0 +1,29 @@
+/* General HBox styling with a dark background */
+#vbox {
+    -fx-cursor: hand;
+    -fx-background-color: rgba(25, 26, 16, 0.65); /* Dark gray or black background */
+    -fx-spacing: 10; /* Space between children elements */
+    -fx-border-color: #191a10;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+
+
+
+/* Label styling within HBox */
+#artistName {
+    -fx-text-fill: #ffffff; /* White text color for visibility */
+    /*-fx-font-family: 'Arial'; !* Font family for labels *!*/
+    -fx-font-weight: bold; /* Bold font weight for text */
+}
+
+/* Insets for specific elements */
+#audioCover {
+    -fx-padding: 0 0 0 50; /* Left padding for the audio cover image */
+}
+
+#artistName {
+    -fx-cursor: hand;
+    -fx-padding: 20 0 0 0; /* Left padding for the audio name label */
+}

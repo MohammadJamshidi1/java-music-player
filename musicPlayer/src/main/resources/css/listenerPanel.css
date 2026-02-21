@@ -1,0 +1,93 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray background */
+}
+
+/* HBox styling */
+#usernameHbox, #mainHbox {
+    -fx-background-color: transparent;
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 30;
+    -fx-padding: 20;
+}
+
+#usernameHbox {
+    -fx-border-color: white;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+}
+
+/* ImageView styling */
+#profilePicture {
+    -fx-fit-height: 100;
+    -fx-fit-width: 100;
+    -fx-pick-on-bounds: true; /* allows the image to be clicked */
+    -fx-preserve-ratio: true;
+}
+
+/* Label styling */
+#username_lbl, #following_lbl, #name_lbl, #phone_lbl, #email_lbl, #credit_lbl, #birthday_lbl, #subscription, #nameLabel, #emailLabel, #creditLabel, #birthdayLabel, #subscriptionLabel {
+    -fx-text-fill: white; /* White text for better contrast */
+    -fx-font-size: 18px; /* Larger font size for better readability */
+}
+
+#following_lbl:hover {
+    -fx-cursor: hand;
+}
+
+/* Button styling */
+#getPremium_btn, #newPlaylist_btn {
+    -fx-background-color: #439f3d; /* Spotify green color */
+    -fx-text-fill: white;
+    -fx-border-width: 0;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 5;
+}
+
+#getPremium_btn:hover, #newPlaylist_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8;
+}
+
+/* GridPane styling */
+#infoGrid {
+    -fx-border-color: white;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-padding: 20 , 20 , 20 , 20;
+    -fx-hgap: 10px; /* horizontal gap between columns */
+    -fx-vgap: 10px; /* vertical gap between rows */
+}
+
+/* VBox styling */
+#playlistVbox {
+    -fx-spacing: 30px;
+}
+
+/* ScrollPane styling */
+#scroll {
+    -fx-border-color: white;
+    -fx-border-width: 5;
+    -fx-border-radius: 20;
+    -fx-background-color: transparent; /* Transparent background for the ScrollPane */
+    -fx-background: #191a10; /* Dark background for the viewport area */
+}
+
+/* ScrollPane's vertical scrollbar styling */
+.scroll-bar:vertical {
+    -fx-background-color: #191a10; /* Dark background for the vertical scrollbar */
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #555; /* Slightly lighter color for the thumb */
+    -fx-background-radius: 5; /* Rounded corners for the thumb */
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: #191a10; /* Dark background for the track */
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: #191a10; /* Dark background for the buttons */
+}

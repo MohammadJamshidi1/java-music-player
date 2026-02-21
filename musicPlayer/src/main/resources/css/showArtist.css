@@ -1,0 +1,29 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray or black background */
+}
+
+/* ScrollPane styling */
+#scroll {
+    -fx-background-color: transparent; /* Transparent background for the ScrollPane */
+    -fx-background: #333; /* Dark background for the viewport area */
+}
+
+/* ScrollPane's vertical scrollbar styling */
+.scroll-bar:vertical {
+    -fx-background-color: #191a10; /* Dark background for the vertical scrollbar */
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #555; /* Slightly lighter color for the thumb */
+    -fx-background-radius: 5; /* Rounded corners for the thumb */
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: #191a10; /* Dark background for the track */
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: #191a10; /* Dark background for the buttons */
+}

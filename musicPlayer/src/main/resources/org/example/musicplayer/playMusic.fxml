@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="root" prefHeight="400.0" prefWidth="900.0" stylesheets="@../../../css/playMusic.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="View.Controllers.PlayMusicController">
+   <children>
+      <ScrollPane fx:id="scroll" hbarPolicy="NEVER" layoutX="624.0" layoutY="25.0" prefHeight="400.0" prefWidth="300.0" vbarPolicy="ALWAYS">
+         <content>
+            <Label fx:id="lyric" alignment="CENTER" ellipsisString="" lineSpacing="6.0" prefWidth="300.0" text="I found a love, for meDarling, just dive right in and follow my leadWell, I found a girl, beautiful and sweetOh, I never knew you were the someone waiting for me'Cause we were just kids when we fell in loveNot knowing what it wasI will not give you up this timeBut darling, just kiss me slowYour heart is all I ownAnd in your eyes, you're holding mineBaby, I'm dancing in the darkWith you between my armsBarefoot on the grassListening to our favourite songWhen you said you looked a messI whispered underneath my breathBut you heard itDarling, you look perfect tonightWell, I found a woman, stronger than anyone I knowShe shares my dreams, I hope that someday I'll share her homeI found a lover, to carry more than just my secretsTo carry love, to carry children of our ownWe are still kids, but we're so in loveFighting against all oddsI know we'll be alright this timeDarling, just hold my handBe my girl, I'll be your manI see my future in your eyesBaby, I'm dancing in the darkWith you between my armsBarefoot on the grassListening to our favorite songWhen I saw you in that dress, looking so beautifulI don't deserve thisDarling, you look perfect tonightBaby, I'm dancing in the darkWith you between my armsBarefoot on the grassListening to our favorite songI have faith in what I seeNow I know I have met an angel in personAnd she looks perfectI don't deserve thisYou look perfect tonight" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="18.0" />
+               </font>
+               <padding>
+                  <Insets left="50.0" right="50.0" />
+               </padding>
+            </Label>
+         </content>
+      </ScrollPane>
+      <ImageView fx:id="AudioCover" fitHeight="200.0" fitWidth="500.0" layoutX="14.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/music-white.png" />
+         </image>
+      </ImageView>
+      <VBox fx:id="infoVbox" layoutX="32.0" layoutY="244.0" prefHeight="150.0" prefWidth="500.0" spacing="30.0">
+         <children>
+            <Label fx:id="AudioName_lbl" prefHeight="40.0" prefWidth="500.0" text="Label">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="Artist_lbl" prefHeight="40.0" prefWidth="500.0" text="Label">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets left="20.0" top="30.0" />
+         </padding>
+      </VBox>
+   </children>
+</AnchorPane>

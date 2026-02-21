@@ -1,0 +1,38 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray or black background */
+}
+
+/* VBox styling to match the HBox styling in your CSS */
+#vbox {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Label styling to match your general button styling */
+#login_lbl {
+    -fx-text-fill: white;
+    -fx-font-size: 48px; /* Adjust the font size as needed */
+}
+
+/* Text Field styling */
+#username_txt, #password_txt {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 0;
+    -fx-background-radius: 20;
+}
+
+/* Button styling */
+#Login_btn {
+    -fx-background-color: #439f3d;
+    -fx-text-fill: white;
+    -fx-border-width: 0;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 20;
+}
+
+#Login_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8;
+}

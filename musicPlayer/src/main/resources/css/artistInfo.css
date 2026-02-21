@@ -1,0 +1,128 @@
+#root {
+    -fx-background-color: #191a10; /* Dark gray background for the main VBox */
+}
+
+#scroll {
+    -fx-background-color: transparent; /* Transparent background for ScrollPane */
+    -fx-background: transparent;
+}
+
+#mainVbox, #audioVbox {
+    -fx-background-color: transparent; /* Transparent background for VBoxes */
+    -fx-spacing: 20; /* Spacing between elements */
+}
+
+#headerHbox {
+    -fx-border-width: 5px;
+    -fx-border-color: white;
+    -fx-border-radius: 20;
+    -fx-background-color: transparent; /* Transparent background for the HBox */
+    -fx-alignment: CENTER_LEFT; /* Align items to the left center */
+    -fx-spacing: 30; /* Spacing between elements */
+    -fx-padding: 10; /* Padding around the HBox */
+}
+
+.button {
+    -fx-background-color: #439f3d; /* Green background for buttons */
+    -fx-text-fill: white; /* White text for buttons */
+    -fx-border-width: 0; /* No border for buttons */
+    -fx-padding: 5px 10px; /* Padding inside buttons */
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+
+.button:hover {
+    -fx-opacity: 0.8; /* Slightly transparent on hover */
+}
+
+.label {
+    -fx-text-fill: white; /* White text for labels */
+    -fx-font-size: 18px; /* Font size for labels */
+}
+
+#infoGrid {
+    -fx-border-width: 5px;
+    -fx-border-color: white;
+    -fx-border-radius: 20;
+    -fx-background-color: transparent; /* Transparent background for GridPane */
+    -fx-hgap: 10; /* Horizontal gap between columns */
+    -fx-vgap: 10; /* Vertical gap between rows */
+}
+
+#infoGrid .label-header {
+    -fx-font-size: 18px; /* Font size for header labels in GridPane */
+    -fx-text-fill: white; /* White text for header labels */
+}
+
+#infoGrid .text-field {
+    -fx-background-color: #ffffff; /* White background for text fields */
+    -fx-border-color: #cccccc; /* Grey border for text fields */
+    -fx-border-width: 1px; /* Border width for text fields */
+    -fx-background-radius: 5; /* Rounded corners for text fields */
+}
+
+
+.slider {
+    -fx-background-color: #191a10;
+}
+/* Customize the slider track */
+.slider .track {
+    -fx-background-color: #333; /* Set a dark color for the track */
+}
+
+/* Customize the slider thumb */
+.slider .thumb {
+    -fx-background-color: #666; /* Set a slightly lighter color for the thumb */
+    -fx-background-radius: 10; /* Adjust the radius as needed */
+    -fx-padding: 5px; /* Add some padding to the thumb */
+}
+
+/* Customize the sidebar background */
+#slideBar {
+    -fx-background-color: #191a10; /* Dark background color */
+    -fx-border-color: #191a10;
+}
+
+/* Customize the ScrollPane background */
+#scroll {
+    -fx-background-color: #191a10; /* Set a dark color for the scrollbar background */
+}
+
+/* Customize the sidebar text color */
+#slideBar .label {
+    -fx-text-fill: white; /* Set the text color to white */
+}
+
+/* Customize the slider tick marks (if applicable) */
+.slider .tick-mark {
+    -fx-stroke: #999; /* Set the color of the tick marks */
+}
+
+/* Customize the vertical scrollbar */
+.scroll-bar:vertical {
+    -fx-background-color: #191a10; /* Set a dark color for the scrollbar background */
+}
+
+/* Customize the thumb (the draggable handle) */
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #666; /* Set a slightly lighter color for the thumb */
+    -fx-background-radius: 10; /* Adjust the radius as needed */
+    -fx-padding: 5px; /* Add some padding to the thumb */
+}
+
+/* Customize the track (the area behind the thumb) */
+.scroll-bar:vertical .track {
+    -fx-background-color: #191a10; /* Set the track color */
+}
+
+#cell1 , #cell2 , #cell3 , #cell4 {
+    /*-fx-border-color: white;*/
+}
+
+#allAudio_lbl {
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-cursor: hand;
+}

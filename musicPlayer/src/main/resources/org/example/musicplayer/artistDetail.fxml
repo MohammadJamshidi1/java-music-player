@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="vbox" alignment="TOP_CENTER" prefHeight="200.0" prefWidth="207.0" spacing="30.0" stylesheets="@../../../css/artistDetail.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="View.Controllers.ArtistDetailController">
+   <children>
+      <HBox fx:id="profileHbox" alignment="CENTER" maxHeight="-Infinity" prefHeight="100.0">
+         <children>
+            <ImageView fx:id="artistPicture" fitHeight="93.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../images/user-white.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+      <Label fx:id="artistName" alignment="BOTTOM_CENTER" contentDisplay="CENTER" prefHeight="40.0" prefWidth="200.0" text="Artist Name" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+   <padding>
+      <Insets top="20.0" />
+   </padding>
+</VBox>

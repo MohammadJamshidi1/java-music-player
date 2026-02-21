@@ -1,0 +1,45 @@
+/* General HBox styling with a dark background */
+#hbox {
+    -fx-background-color: rgba(51, 51, 51, 0.66); /* Dark gray or black background */
+    -fx-alignment: center-left; /* Align children to the center left */
+    -fx-spacing: 10; /* Space between children elements */
+    -fx-border-color: #191a10;
+    -fx-background-radius: 10;
+}
+
+/* ImageView styling within HBox */
+#audioCover, #audioPlay, #audioPause {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 10, 0, 0, 10); /* Shadow effect for images */
+}
+
+#audioCover {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+/* Label styling within HBox */
+#audioName, #artistName {
+    -fx-text-fill: #ffffff; /* White text color for visibility */
+    /*-fx-font-family: 'Arial'; !* Font family for labels *!*/
+    -fx-font-weight: bold; /* Bold font weight for text */
+}
+
+/*!* Hover effect for interactive elements *!*/
+#audioPlay:hover, #audioPause:hover {
+    -fx-cursor: hand; /* Change cursor to hand symbol */
+    /*-fx-opacity: 0.8; !* Slightly transparent when hovered *!*/
+}
+
+/* Insets for specific elements */
+#audioCover {
+    -fx-padding: 0 0 0 50; /* Left padding for the audio cover image */
+}
+
+#audioName {
+    -fx-cursor: hand;
+    -fx-padding: 0 0 0 50; /* Left padding for the audio name label */
+}
+
+#audioCover, #audioPlay, #audioPause {
+    -fx-background-color: white;
+}

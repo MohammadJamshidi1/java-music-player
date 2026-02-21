@@ -1,0 +1,39 @@
+/* General AnchorPane styling */
+#root {
+    -fx-background-color: #191a10; /* Dark gray background for the root pane */
+}
+
+/* VBox styling to match the HBox styling in your CSS */
+#vbox {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Label styling to match the general text styling */
+#report_lbl {
+    -fx-text-fill: white; /* Assuming you want white text to stand out on the dark background */
+    -fx-font-size: 48px; /* Size as per your original FXML */
+}
+
+/* TextArea styling to match the text field styling */
+#textArea {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 20;
+}
+
+/* Button styling to match your CSS file */
+#report_btn {
+    -fx-background-color: #439f3d; /* Green background */
+    -fx-text-fill: white; /* White text */
+    -fx-border-width: 0;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 5; /* Rounded corners */
+}
+
+#report_btn:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 0.8; /* Slightly transparent on hover */
+}
